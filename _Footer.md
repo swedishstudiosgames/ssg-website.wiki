@@ -1,0 +1,1 @@
+`<i>&copy;&nbsp;2008-2022&nbsp;SwedishStudios&nbsp;Games</i>`
