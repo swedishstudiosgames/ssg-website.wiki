@@ -1,1 +1,1 @@
-Copyright&copy;&nbsp;2008-2022&nbsp;SwedishStudios&nbsp;Games
+Copyright&copy;&nbsp;2008-2026&nbsp;SwedishStudios&nbsp;Games
